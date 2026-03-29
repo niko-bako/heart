@@ -1,0 +1,13 @@
+{
+  "name": "heart",
+  "type": "module",
+  "engines": {
+    "bun": "1.2.2"
+  },
+  "devDependencies": {
+    "@types/bun": "1.2.2"
+  },
+  "peerDependencies": {
+    "typescript": "5.9.3"
+  }
+}
